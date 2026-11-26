@@ -560,7 +560,11 @@ def _analyze(case_dir: Path, image, ckpt: str, gt: str | None, input_meta: dict 
                 l["nodule_type"] = None
     if rep.get("model") in ("N8", "SenGuard-3D"):
         patient["model_prob_note"] = "sertifikatlanmagan klassifikator"
-        patient["n_asosiy"] = len(_real); patient["n_qoshimcha"] = len(rep["lesions"]) - len(_real)
+        # sanoq triaj toifasi bo'yicha (3.3-§ qoidasi): faqat detektor topgan (taxminiy o'lchamli) «asosiy» o'choqlar ham «asosiy»;
+        # ular Lung-RADS bilan baholanmaydi va alohida n_asosiy_taxminiy da ko'rsatiladi
+        _asos = [l for l in rep["lesions"] if l.get("tier", "asosiy") == "asosiy"]
+        patient["n_asosiy"] = len(_asos); patient["n_qoshimcha"] = len(rep["lesions"]) - len(_asos)
+        patient["n_asosiy_taxminiy"] = sum(1 for l in _asos if l.get("approx"))
         if not _real and rep["lesions"]:
             patient.update({"lung_rads": None, "rads_risk_pct": None, "ai_conclusion": "faqat_qoshimcha", "worst_lesion": None,
                             "rads_notes": ["faqat_qoshimcha_nomzodlar_shifokor_korigi_shart"]})

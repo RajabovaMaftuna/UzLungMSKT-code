@@ -1,0 +1,31 @@
+patient_code,exam,modality,reference_annotated,reference_lung_tumours,lesions,primary,secondary,reviewed,tumor,node,uncertain,reject,undecided,ai_lung_rads,rad_lung_rads,ai_conclusion,rad_final_diagnosis
+LC001,E1,CT,False,0,1,1,0,True,1,0,0,0,0,4A,4A,high_suspicion,lung_cancer_suspected
+LC001,E2,CT,False,0,1,1,0,True,1,0,0,0,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC002,E1,CT,False,0,5,2,3,True,1,0,0,4,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC002,E2,CT,False,0,6,3,3,True,1,0,2,3,0,3,3,high_suspicion,follow_up
+LC002,E3,CT,False,0,4,3,1,True,1,0,2,1,0,2,2,high_suspicion,benign_lesion
+LC004,E1,CT,False,0,7,4,3,True,2,0,2,3,0,4A,4A,high_suspicion,lung_cancer_suspected
+LC005,E1,CT,False,0,5,2,3,True,0,2,0,3,0,2,2,high_suspicion,benign_lesion
+LC005,E2,CT,False,0,9,4,5,True,2,2,0,5,0,2,2,high_suspicion,follow_up
+LC005,E3,PET/CT (CT part),True,0,8,4,4,True,2,0,2,4,0,2,2,high_suspicion,follow_up
+LC006,E1,CT,False,0,20,4,16,False,0,0,0,0,20,4B,,high_suspicion,
+LC006,E2,CT,True,1,29,8,21,True,8,0,0,21,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC007,E1,CT,False,0,17,5,12,True,3,0,3,11,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC007,E2,PET/CT (CT part),True,1,13,4,9,True,4,0,0,9,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC010,E1,PET/CT (CT part),True,1,28,1,27,True,1,0,0,27,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC011,E1,PET/CT (CT part),True,1,28,5,23,True,5,0,0,20,3,4B,4B,high_suspicion,lung_cancer_suspected
+LC012,E1,PET/CT (CT part),True,1,20,2,18,True,2,0,0,18,0,4A,4A,high_suspicion,lung_cancer_suspected
+LC012,E2,CT,False,0,5,3,2,True,3,0,0,2,0,4A,4A,high_suspicion,lung_cancer_suspected
+LC012,E3,CT,False,0,9,1,8,True,1,0,0,8,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC013,E1,CT,False,0,43,16,27,True,11,0,1,31,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC014,E1,PET/CT (CT part),True,1,23,4,19,True,4,0,0,19,0,4A,4A,high_suspicion,lung_cancer_suspected
+LC015,E1,PET/CT (CT part),False,0,7,5,2,True,3,0,1,3,0,4A,4A,high_suspicion,lung_cancer_suspected
+LC015,E2,CT,False,0,6,4,2,True,2,0,0,4,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC016,E1,CT,False,0,2,0,2,True,0,0,0,2,0,,,faqat_qoshimcha,no_pathology
+LC017,E1,CT,False,0,14,3,11,True,3,0,0,11,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC018,E1,PET/CT (CT part),True,1,6,3,3,True,1,0,0,5,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC021,E1,CT,False,0,32,6,26,True,4,0,0,28,0,4A,4A,high_suspicion,lung_cancer_suspected
+LC021,E2,PET/CT (CT part),True,1,11,1,10,True,1,0,0,10,0,4B,4B,high_suspicion,lung_cancer_suspected
+LC023,E1,PET/CT (CT part),True,0,16,4,12,True,2,0,0,14,0,2,2,high_suspicion,benign_lesion
+LC024,E1,PET/CT (CT part),True,1,25,6,19,True,6,0,0,19,0,4A,4A,high_suspicion,lung_cancer_suspected
+LC025,E1,CT,False,0,26,4,22,True,2,0,2,22,0,2,2,high_suspicion,benign_lesion

@@ -1,0 +1,89 @@
+{
+ "tekshiruvlar": 30,
+ "korilgan": 29,
+ "subyektlar": 19,
+ "ochoqlar_korilgan_tekshiruvlarda": 406,
+ "qarorlar": {
+  "tumor": 77,
+  "reject": 307,
+  "uncertain": 15,
+  "node": 4,
+  "qarorsiz": 3
+ },
+ "osimta_ulushi_hammasi": {
+  "tumor": 77,
+  "n": 403,
+  "ulush": 0.191,
+  "ci95": [
+   0.152,
+   0.231
+  ]
+ },
+ "osimta_ulushi_asosiy": {
+  "tumor": 77,
+  "n": 109,
+  "ulush": 0.706,
+  "ci95": [
+   0.598,
+   0.827
+  ]
+ },
+ "osimta_ulushi_qoshimcha": {
+  "tumor": 0,
+  "n": 294,
+  "ulush": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ "rad_etilgan_tekshiruvga": {
+  "mediana": 8,
+  "q1": 3,
+  "q3": 19,
+  "jami": 307
+ },
+ "tumor_tekshiruvga": {
+  "jami": 77,
+  "tumorli_tekshiruvlar": 27
+ },
+ "yakuniy_tashxis": {
+  "lung_cancer_suspected": 21,
+  "follow_up": 3,
+  "benign_lesion": 4,
+  "no_pathology": 1
+ },
+ "radiolog_lung_rads": {
+  "4A": 8,
+  "4B": 13,
+  "3": 1,
+  "2": 6,
+  "yo‘q": 1
+ },
+ "lung_rads_moslik": {
+  "n": 28,
+  "aniq_mos": 28,
+  "kappa": 1.0,
+  "kappa_chiziqli": 1.0,
+  "radiolog_pastroq": 0,
+  "radiolog_yuqoriroq": 0
+ },
+ "saraton_gumoni": {
+  "n": 29,
+  "ikkalasi_ha": 21,
+  "ikkalasi_yoq": 8,
+  "SI_ha_rad_yoq": 0,
+  "SI_yoq_rad_ha": 0
+ },
+ "etalon_bilan": {
+  "etalonli_tekshiruvlar": 11,
+  "ochoqlar": 204,
+  "etalon_osimta_ochoqlari": 36,
+  "ulardan_radiolog_tumor": 8,
+  "etalon_tasdiqlanmagan": 167,
+  "ulardan_radiolog_reject": 138,
+  "tasdiqlanmaganda_radiolog_tumor": 27,
+  "kappa_ochoq": 0.056,
+  "mos_ulush": 0.725
+ }
+}

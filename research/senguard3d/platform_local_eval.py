@@ -68,10 +68,11 @@ for c in sorted(latest, key=lambda k: (k.split('_')[0], order[k])):
                          'lung_rads': l.get('lung_rads'), 'nodule_type': l.get('nodule_type'), 'detector_only': l.get('approx'),
                          'classifier_prob_pct': l.get('model_prob_pct')})
     pt = rep.get('patient', {})
+    # primary/secondary: per-lesion triage tier (Sec. 3.3 rule). The v1.0.1 report header n_asosiy omitted detector-only (approx) primary lesions.
     ex_rows.append({'patient_code': c.split('_')[0], 'exam': order[c], 'split': it.get('split', ''), 'modality': 'PET/CT (CT part)' if c.endswith('PETCT') else 'CT',
                     'manufacturer': v['scanner'].split(' ')[0], 'slice_spacing_mm': v['spacing_xyz_mm'].split('x')[-1], 'reference_annotated': bool(it.get('lesion')),
                     'reference_lung_tumours': len(vals), 'detected': sum(found), 'patient_loss_L': (0 if all(found) else 1) if vals else '',
-                    'platform_lesions': len(rep['lesions']), 'primary': pt.get('n_asosiy'), 'secondary': pt.get('n_qoshimcha'),
+                    'platform_lesions': len(rep['lesions']), 'primary': sum(l.get('tier', 'asosiy') == 'asosiy' for l in rep['lesions']), 'secondary': sum(l.get('tier', 'asosiy') != 'asosiy' for l in rep['lesions']),
                     'lesions_on_tumour': tp, 'lesions_on_node_or_uncertain': oth, 'lesions_not_confirmed': unc,
                     'patient_lung_rads': pt.get('lung_rads'), 'ai_conclusion': pt.get('ai_conclusion'), 'reliability': pt.get('reliability'),
                     'dice_vs_reference': round(rep['vs_ground_truth']['dice'], 3) if rep.get('vs_ground_truth') else '',
